@@ -75,3 +75,10 @@ D2_loss_customers.csv
 - sales_analysis.db → database
 - retail_sales_analysis.sql → SQL queries
 - CSV files → analysis outputs
+
+## How to Run the Project
+
+1. Download the repository.
+2. Open the database file `sales_analysis.db` using DB Browser for SQLite.
+3. Open the SQL script `retail_sales_analysis.sql`.
+4. Execute queries to reproduce the analysis.
